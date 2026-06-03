@@ -1,4 +1,5 @@
 /** @type {import('tailwindcss').Config} */
+// Forced rebuild comment to clear Vite cache
 export default {
   content: [
     "./index.html",
