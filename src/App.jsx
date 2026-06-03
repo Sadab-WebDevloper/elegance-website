@@ -13,7 +13,7 @@ import Footer from './components/Footer';
 
 function App() {
   const [cartItems, setCartItems] = useState(() => {
-    const savedCart = localStorage.getItem('wow_food_cart');
+    const savedCart = localStorage.getItem('savoria_cart');
     return savedCart ? JSON.parse(savedCart) : [];
   });
   const [isCartOpen, setIsCartOpen] = useState(false);
@@ -21,7 +21,7 @@ function App() {
   const [activeSection, setActiveSection] = useState('home');
 
   useEffect(() => {
-    localStorage.setItem('wow_food_cart', JSON.stringify(cartItems));
+    localStorage.setItem('savoria_cart', JSON.stringify(cartItems));
   }, [cartItems]);
 
   useEffect(() => {
@@ -74,6 +74,10 @@ function App() {
     <div className="min-h-screen bg-surface-900 flex flex-col font-sans select-none antialiased relative overflow-x-hidden">
       {/* Noise Texture */}
       <div className="fixed inset-0 bg-noise opacity-[0.03] pointer-events-none mix-blend-overlay z-0" />
+      
+      {/* Dynamic Glowing Orbs */}
+      <div className="fixed top-[-10%] left-[-10%] w-[40%] h-[40%] bg-primary-500/20 rounded-full blur-[120px] pointer-events-none z-0" />
+      <div className="fixed bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-primary-600/20 rounded-full blur-[120px] pointer-events-none z-0" />
 
       <Header />
       <Navbar

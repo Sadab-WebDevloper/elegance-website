@@ -41,7 +41,7 @@ const Navbar = ({ activeSection, cartCount, onCartClick, onBookingClick }) => {
                 <img src="/image/logo.jpg" alt="Logo" className="w-full h-full object-cover" />
               </div>
               <h2 className="text-lg md:text-2xl font-bold font-serif text-white tracking-tight">
-                Wow <span className="text-primary-500">Food</span>
+                Savo<span className="text-primary-500">ria</span>
               </h2>
             </a>
 

@@ -24,7 +24,7 @@ const BookingModal = ({ isOpen, onClose }) => {
     setTimeout(() => {
       setIsLoading(false);
       setSuccess(true);
-      setBookingRef('WOW-' + Math.floor(100000 + Math.random() * 900000));
+      setBookingRef('SAV-' + Math.floor(100000 + Math.random() * 900000));
     }, 2000);
   };
 
@@ -136,7 +136,7 @@ const BookingModal = ({ isOpen, onClose }) => {
                         type="email"
                         name="email"
                         required
-                        placeholder="contact@wowfood.com"
+                        placeholder="contact@savoria.com"
                         value={formData.email}
                         onChange={handleChange}
                         className="w-full bg-surface-900 border border-white/10 px-4 md:px-5 py-3.5 md:py-4 rounded-xl md:rounded-2xl text-xs md:text-sm font-medium text-white placeholder-neutral-600 outline-none focus:border-primary-500 focus:ring-1 focus:ring-primary-500 transition-all shadow-inner"

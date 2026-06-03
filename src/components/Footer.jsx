@@ -15,7 +15,7 @@ const Footer = () => {
             </div>
             <div>
               <h3 className="text-white font-serif font-bold text-xl md:text-2xl leading-none">
-                Wow <span className="text-primary-500">Food</span>
+                Savo<span className="text-primary-500">ria</span>
               </h3>
             </div>
           </div>
@@ -66,9 +66,9 @@ const Footer = () => {
               <Phone className="w-4 h-4 md:w-5 md:h-5 text-primary-500 flex-shrink-0" />
               <span>+91 89738 78636</span>
             </a>
-            <a href="mailto:contact@wowfood.com" className="flex items-center gap-3 md:gap-4 text-neutral-400 hover:text-white transition-colors">
+            <a href="mailto:contact@savoria.com" className="flex items-center gap-3 md:gap-4 text-neutral-400 hover:text-white transition-colors">
               <Mail className="w-4 h-4 md:w-5 md:h-5 text-primary-500 flex-shrink-0" />
-              <span>contact@wowfood.com</span>
+              <span>contact@savoria.com</span>
             </a>
           </div>
         </div>
@@ -98,7 +98,7 @@ const Footer = () => {
 
       {/* Bottom copy banner */}
       <div className="max-w-7xl mx-auto mt-12 md:mt-20 pt-6 md:pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-4 text-neutral-500 text-[9px] md:text-[10px] font-bold tracking-[0.15em] uppercase text-center sm:text-left">
-        <span>© {currentYear} Wow Food Restaurant. All Rights Reserved.</span>
+        <span>© {currentYear} Savoria Restaurant. All Rights Reserved.</span>
         <span>Premium Design Aesthetic</span>
       </div>
     </footer>
